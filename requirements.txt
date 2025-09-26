@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+Pillow
+torch
+torchvision
+transformers
+sentence-transformers
+qdrant-client
+numpy
+opencv-python
+python-dotenv
+pydantic
+aiofiles
